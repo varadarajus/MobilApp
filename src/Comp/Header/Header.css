@@ -1,0 +1,22 @@
+.options {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header {
+  margin: 20px;
+}
+
+.add-task {
+  width: 70px;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.add-items {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
